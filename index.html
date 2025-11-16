@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To my Sebby</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Dancing+Script:wght@700&display=swap');
+        body { font-family: 'Inter', sans-serif; overflow: hidden; } /* Hide overflow for floating hearts */
+
+        /* Custom class for the new script font */
+        .moontime-script {
+            font-family: 'Dancing Script', cursive;
+            font-weight: 700;
+        }
+
+        /* Styles for the floating hearts background */
+        .hearts-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none; /* Allows clicks to pass through */
+            overflow: hidden;
+            z-index: 0; /* Ensure it stays behind content */
+        }
+
+        .heart {
+            position: absolute;
+            background-color: #fca5a5; /* Light pink heart */
+            animation: floatUp 10s infinite ease-in forwards;
+            opacity: 0; /* Start invisible */
+            transform: translateY(0);
+        }
+
+        .heart::before,
+        .heart::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: inherit;
+            border-radius: 50%;
+        }
+
+        .heart::before {
+            top: -50%;
+            left: 0;
+        }
+
+        .heart::after {
+            top: 0;
+            left: 50%;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) scale(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.8;
+                transform: translateY(90vh) scale(0.6);
+            }
+            100% {
+                transform: translateY(-10vh) scale(1.2);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-pink-50 to-red-100 min-h-screen flex items-center justify-center p-4">
+
+    <div class="hearts-container" id="hearts-container"></div>
+
+    <div id="app" class="w-full max-w-lg bg-white shadow-2xl rounded-xl p-8 space-y-8 text-center border-t-4 border-pink-400 relative z-10">
+        
+        <h1 class="text-6xl font-extrabold text-gray-800 tracking-tight moontime-script">To my Sebby</h1>
+        <p class="text-gray-500">Click the jar for a message from me to you.</p>
+
+        <div class="flex flex-col items-center justify-center space-y-4">
+            <button id="jar-button" class="group relative p-0 bg-transparent rounded-full transition-all duration-300 hover:scale-105 active:scale-95 transform">
+                <svg class="w-48 h-auto transition-transform duration-500 group-hover:rotate-1" viewBox="0 0 200 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M165.714 246.721C165.714 246.721 176.602 245.894 186.257 236.467C195.912 227.04 199.113 214.332 199.113 200.758V50.089C199.113 36.516 195.912 23.808 186.257 14.381C176.602 4.954 165.714 4.127 165.714 4.127H34.286C34.286 4.127 23.398 4.954 13.743 14.381C4.088 23.808 0.887 36.516 0.887 50.089V200.758C0.887 214.332 4.088 227.04 13.743 236.467C23.398 245.894 34.286 246.721 34.286 246.721H165.714Z" fill="white" stroke="#333333" stroke-width="2"/>
+                    
+                    <g opacity="0.9">
+                        <circle cx="65" cy="190" r="8" fill="#F49AC1"/>
+                        <circle cx="125" cy="170" r="8" fill="#F49AC1"/>
+                        <circle cx="75" cy="135" r="8" fill="#F49AC1"/>
+                        <circle cx="105" cy="80" r="8" fill="#F49AC1"/>
+                        <circle cx="155" cy="110" r="8" fill="#F49AC1"/>
+                        <circle cx="55" cy="160" r="8" fill="#F49AC1"/>
+                        <circle cx="95" cy="210" r="8" fill="#F49AC1"/>
+                        <circle cx="135" cy="140" r="8" fill="#F49AC1"/>
+                        
+                        <circle cx="90" cy="175" r="8" fill="#ADD8E6"/>
+                        <circle cx="145" cy="200" r="8" fill="#ADD8E6"/>
+                        <circle cx="115" cy="120" r="8" fill="#ADD8E6"/>
+                        <circle cx="70" cy="100" r="8" fill="#ADD8E6"/>
+                        <circle cx="100" cy="60" r="8" fill="#ADD8E6"/>
+                        <circle cx="155" cy="180" r="8" fill="#ADD8E6"/>
+                        <circle cx="80" cy="70" r="8" fill="#ADD8E6"/>
+
+                        <circle cx="80" cy="210" r="8" fill="#FFA07A"/>
+                        <circle cx="110" cy="150" r="8" fill="#FFA07A"/>
+                        <circle cx="60" cy="90" r="8" fill="#FFA07A"/>
+                        <circle cx="130" cy="60" r="8" fill="#FFA07A"/>
+                        <circle cx="105" cy="195" r="8" fill="#FFA07A"/>
+                        <circle cx="85" cy="110" r="8" fill="#FFA07A"/>
+                        <circle cx="145" cy="40" r="8" fill="#FFA07A"/>
+                        <circle cx="50" cy="215" r="8" fill="#FFA07A"/>
+
+                        <circle cx="135" cy="220" r="8" fill="#FFD700"/>
+                        <circle cx="85" cy="140" r="8" fill="#FFD700"/>
+                        <circle cx="120" cy="10" r="8" fill="#FFD700"/>
+                        <circle cx="155" cy="230" r="8" fill="#FFD700"/>
+                        <circle cx="75" cy="30" r="8" fill="#FFD700"/>
+                        <circle cx="160" cy="90" r="8" fill="#FFD700"/>
+                        <circle cx="45" cy="50" r="8" fill="#FFD700"/>
+                        <circle cx="105" cy="10" r="8" fill="#FFD700"/>
+                    </g>
+                    
+                    <rect x="25" y="-25" width="150" height="25" rx="5" fill="#FFB6C1" stroke="#333333" stroke-width="2"/>
+                    <rect x="20" y="-5" width="160" height="10" rx="2" fill="#FFB6C1" stroke="#333333" stroke-width="2"/>
+                    <path d="M25 0H175" stroke="#333333" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M30 -3H170" stroke="#333333" stroke-width="0.8" stroke-dasharray="2 2"/>
+                    <path d="M35 -6H165" stroke="#333333" stroke-width="0.8" stroke-dasharray="2 2"/>
+                </svg>
+            </button>
+        </div>
+
+        <div id="message-output" class="min-h-[100px] flex items-center justify-center bg-pink-100 rounded-lg p-6 shadow-inner transition-opacity duration-500 ease-in-out">
+            <p class="text-xl font-semibold text-pink-700 italic">Click the jar to pull a message!</p>
+        </div>
+
+    </div>
+
+    <script>
+        // --- DOM Elements ---
+        const jarButton = document.getElementById('jar-button');
+        const messageOutput = document.getElementById('message-output');
+        const heartsContainer = document.getElementById('hearts-container');
+
+        // --- Hardcoded Messages ---
+        const messages = [
+            "I love you forever and always.",
+            "You are amazing.",
+            "You are loved.",
+            "You always brighten my day.",
+            "Hi baby, have a great day!",
+            "I love you more than the grains of sand in all the seas.",
+            "I love you more than the stars in the sky.",
+            "You're the sweetest man I've ever met. I love you!",
+            "Stay happy, my love! You deserve all the good things this life has to offer.",
+            "You are brave and strong. Fighting!",
+            "I miss you always! Do you miss me too? :<",
+            "You're always so cute and adorable.",
+            "I will love you forever.",
+            "My love for you is never ending.",
+            "I feel overflowing love for you.",
+            "You own my heart and soul. You own me completely.",
+            "I love you once, love you still, always have, and always will.",
+            "My heart is yours forever. Treasure it, okay?",
+            "You are my everything.",
+            "You are my favorite person.",
+            "I want to make more memories with you.",
+            "I'm so lucky to have you.",
+            "I'm always thinking of you.",
+            "Thank you for everything you do.",
+            "Thank you for being you.",
+            "Thank you for existing.",
+            "I'm always proud of you.",
+            "You make me the happiest.",
+            "I smile every time i think of you.",
+            "You're all i ever need.",
+            "You're my favorite chapter.",
+            "You're my favorite notification.",
+            "My heart is yours for the rest of our lives.",
+            "I love you to the moon and back.",
+            "You are all i want.",
+            "I wanna be yours forever.",
+            "I love you more today than i did yesterday.",
+            "You brighten my life.",
+            "You're my ray of sunshine."
+        ];
+        
+        // --- Application Setup ---
+
+        function initializeApp() {
+            jarButton.disabled = false;
+            createHearts(); // Call the function to generate floating hearts
+        }
+        
+        // --- Heart Generation Logic (for background) ---
+        function createHearts() {
+            const numberOfHearts = 20; // Adjust as desired
+            for (let i = 0; i < numberOfHearts; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                const size = Math.random() * 20 + 10; // Hearts between 10px and 30px
+                heart.style.width = `${size}px`;
+                heart.style.height = `${size}px`;
+                heart.style.left = `${Math.random() * 100}vw`; // Random horizontal position
+                heart.style.animationDelay = `${Math.random() * 10}s`; // Stagger animation start
+                heartsContainer.appendChild(heart);
+            }
+        }
+
+        // --- Application Logic ---
+
+        function displayRandomMessage() {
+            if (messages.length === 0) {
+                messageOutput.innerHTML = `<p class="text-xl font-semibold text-red-600 italic">The jar is empty! Time to add some light.</p>`;
+                return;
+            }
+
+            const randomIndex = Math.floor(Math.random() * messages.length);
+            const randomMessage = messages[randomIndex];
+            
+            // Fade out the current message
+            messageOutput.style.opacity = '0';
+            
+            // Wait for fade out, then change content and fade back in
+            setTimeout(() => {
+                messageOutput.innerHTML = `<p class="text-2xl font-bold text-pink-700">${randomMessage}</p>`;
+                messageOutput.style.opacity = '1';
+            }, 300); // 300ms matches the CSS transition duration
+        }
+
+        // --- Event Listeners ---
+        jarButton.addEventListener('click', displayRandomMessage);
+        
+        // Initial setup call
+        initializeApp();
+
+    </script>
+</body>
+</html>
